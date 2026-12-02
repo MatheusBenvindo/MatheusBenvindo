@@ -2,7 +2,7 @@
 
 [Voltar ao perfil](https://github.com/MatheusBenvindo)
 
-[Banco de dados](#banco-de-dados) | [Python e IA](#python-e-ia) | [Desenvolvimento web](#desenvolvimento-web) | [Testes e qualidade](#testes-e-qualidade) | [Engenharia e AKCIT](#engenharia-e-akcit) | [Projetos](#projetos)
+[Banco de dados](#banco-de-dados) | [Python e IA](#python-e-ia) | [Desenvolvimento web](#desenvolvimento-web) | [Testes e qualidade](#testes-e-qualidade) | [Projetos](#projetos)
 
 <a id="banco-de-dados"></a>
 
@@ -53,19 +53,6 @@ Materiais de aula com código privado.
 | Testes de integração com GenAI | API HTTP local que calcula médias, com 19 testes de integração. | Código privado |
 | Testes de sistemas | Material de aula com aplicação Python e testes. | Código privado |
 | Automação e relatório de testes | pytest com relatório gerado em Word. | Código privado |
-
-<a id="engenharia-e-akcit"></a>
-
-## Engenharia e AKCIT
-
-Trabalhos do curso de Engenharia de Software com IA generativa (AKCIT/UFG).
-
-| Material | Conteúdo | Acesso |
-|---|---|---|
-| Engenharia de requisitos | Especificação do Eventus, sistema de gestão de eventos. | [Repositório](https://github.com/MatheusBenvindo/AKCIT-2---ENGENHARIA-DE-REQUISITOS) |
-| SkyMetrics | Consulta de clima em Python com conversão de temperaturas e testes. | [Repositório](https://github.com/MatheusBenvindo/AKCIT-MINI-PROJETO) |
-| Arquitetura e diagramas | Sistema de controle de despesas em visão de containers. | [Repositório](https://github.com/MatheusBenvindo/DiagramaCodeAkcit) |
-| Monitor de APIs | Monitor HTTP com tratamento de falhas e riscos técnicos. | [Repositório](https://github.com/MatheusBenvindo/projeto-riscos-api) |
 
 <a id="projetos"></a>
 

@@ -43,8 +43,8 @@ MBA in Data Analytics, postgraduate degree in IT Audit and Governance, and a Com
 ### GitHub activity
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusBenvindo/MatheusBenvindo/main/assets/langs-dark-e1f17f4e.svg" /><img width="49%" src="https://raw.githubusercontent.com/MatheusBenvindo/MatheusBenvindo/main/assets/langs-light-778db4f1.svg" alt="Most used languages" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusBenvindo/MatheusBenvindo/main/assets/stats-dark-782791a1.svg" /><img width="49%" src="https://raw.githubusercontent.com/MatheusBenvindo/MatheusBenvindo/main/assets/stats-light-e7aa46d3.svg" alt="GitHub activity statistics" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusBenvindo/MatheusBenvindo/main/assets/langs-dark-0e743da4.svg" /><img width="49%" src="https://raw.githubusercontent.com/MatheusBenvindo/MatheusBenvindo/main/assets/langs-light-560df0f9.svg" alt="Most used languages" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusBenvindo/MatheusBenvindo/main/assets/stats-dark-181fd3e7.svg" /><img width="49%" src="https://raw.githubusercontent.com/MatheusBenvindo/MatheusBenvindo/main/assets/stats-light-581d2824.svg" alt="GitHub activity statistics" /></picture>
 </p>
 
 ### Materials by subject

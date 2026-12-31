@@ -44,7 +44,7 @@ MBA em Análise de Dados, pós-graduação em Auditoria e Governança de TI e gr
 
 <p>
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusBenvindo/MatheusBenvindo/main/assets/langs-dark-0e743da4.svg" /><img width="49%" src="https://raw.githubusercontent.com/MatheusBenvindo/MatheusBenvindo/main/assets/langs-light-560df0f9.svg" alt="Linguagens mais usadas" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusBenvindo/MatheusBenvindo/main/assets/stats-dark-181fd3e7.svg" /><img width="49%" src="https://raw.githubusercontent.com/MatheusBenvindo/MatheusBenvindo/main/assets/stats-light-581d2824.svg" alt="Estatísticas de atividade no GitHub" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusBenvindo/MatheusBenvindo/main/assets/stats-dark-816c5f43.svg" /><img width="49%" src="https://raw.githubusercontent.com/MatheusBenvindo/MatheusBenvindo/main/assets/stats-light-6829eabc.svg" alt="Estatísticas de atividade no GitHub" /></picture>
 </p>
 
 ### Materiais por assunto
